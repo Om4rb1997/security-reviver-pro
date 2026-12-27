@@ -62,3 +62,4 @@ Set a weekly scheduled scan before you close the app the first time. People forg
 Security Reviver Pro is a product of ReviverSoft. Windows is a trademark of Microsoft Corporation. This page is an independent write up and is not affiliated with or endorsed by ReviverSoft or Microsoft. Features and wording may differ between versions.
 
 <!-- m:5b9bc26417 -->
+
